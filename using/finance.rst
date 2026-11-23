@@ -73,6 +73,21 @@ Permissions
 ~~~~~~~~~~~
 Make sure everyone in the organisation has read permission for the business.
 
+Payments and debtors follow the permission of the business, not of the books. With read permission on the business,
+users can view and export the payments and debtors. To change payments or send reminders they need write permission on
+the business and these :ref:`module permissions <modules-permissions>` of the Finance module:
+
+- Change payments: add, change, verify, import and delete payments.
+- Send reminders: process the debtor actions that send reminders to customers.
+
+Read only access, for example for an accountant
+***********************************************
+To let a user view and export invoices, payments and debtors without changing anything:
+
+1. Give the group read permission on the books it should see and on the business.
+2. In System settings -> Modules, open the permissions of the Finance module and turn off "Change payments" and
+   "Send reminders" for the group.
+
 Books
 `````
 Now that the business has been setup it's time to configure books for your business. By default it already has
@@ -293,6 +308,7 @@ Payments
 ````````
 You can manually add payments to the invoices but you can also import them using a CSV or MT940 file. It's also
 possible to connect a payment provider like PayPal, Mollie, MultiSafePay or any other that we can integrate for you.
+Adding, changing and importing payments requires the "Change payments" permission, see `Permissions`_.
 
 Debtors
 ```````
@@ -306,7 +322,8 @@ those that need to be reminded. You can control that in the `Debtor management`_
    Debtors
 
 From the "Process actions" menu you can choose a real or test run. With the test run it will be sent to the account used
-for sending out reminders configured in the :ref:`Business<Business finance>`.
+for sending out reminders configured in the :ref:`Business<Business finance>`. The "Process actions" menu requires
+the "Send reminders" permission, see `Permissions`_.
 
 The outstanding invoices statement looks like this by default:
 
