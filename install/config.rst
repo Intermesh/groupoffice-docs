@@ -43,7 +43,8 @@ Here's a list of config options:
    zpush2_special_log_users      array   Set to usernames you want to debug. eg. ['testuser', 'testuser2']
    vmail_path                    string  Customize where mail is stored. Defaults to "/var/mail/vhosts/"
    custom_css_url                string  URL to stylesheet to load in the web interface.
-   email_enable_labels           bool    Enable labels for e-mail if IMAP server supports it
+   email_enable_labels           bool    Enable :ref:`labels <email-labels>` for e-mail if IMAP server supports it. Enabled by default.
+   email_max_labels              int     Maximum number of e-mail labels per account. Defaults to 10.
    allow_themes                  bool    Enable themes
    theme                         bool    Default theme ("Paper")
    checkForUpdates               bool    Check if there's a new version available. Enabled by default.

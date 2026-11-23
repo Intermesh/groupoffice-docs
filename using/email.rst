@@ -147,6 +147,53 @@ and choose "Subscribe to folders". Enable or disable folders and press "Ok".
    Subscribe folders
 
 
+.. _email-labels:
+
+Labels
+------
+Labels are colored tags you can put on e-mail messages, for example "Important" or "To do". A message
+can have more than one label.
+
+Labels are stored on the mail server as IMAP keywords. So they stay on the message when you move it to
+another folder, and other mail clients that support keywords can show them too.
+
+Labeling messages
+`````````````````
+Right click one or more messages in the message grid and choose "Labels". Check a label to add it to the
+selected messages or uncheck it to remove it.
+
+The labels of a message are shown as colored blocks in the "Labels" column of the message grid and at the
+top of the message. Hover over a colored block to see the name of the label.
+
+To find messages with a label, click the search type button next to the search field above the message grid
+and choose "Advanced". Select the label in the "Labels" field.
+
+Managing labels
+```````````````
+Labels belong to an e-mail account, so each account has its own set of labels. Everyone who has access to
+the account sees the same labels.
+
+To add, rename, recolor or delete labels go to:
+
+E-mail -> Administration -> Accounts -> Double click account -> Labels
+
+When an account is created, it gets five default labels: "Label 1" to "Label 5". They use the keywords
+``$label1`` to ``$label5``, which are the same keywords Thunderbird uses for its default tags. You can rename
+them and change their colors.
+
+When you add a new label, its keyword is made from the name. For example the label "To do" gets the keyword
+``to-do``. When you rename a label later, the keyword stays the same, so messages keep their label.
+
+An account can have up to 10 labels. An administrator can change this maximum with the ``email_max_labels``
+option in the :ref:`configuration file <configuration>`.
+
+.. note:: Labels are enabled by default. An administrator can disable them with
+   ``$config['email_enable_labels'] = false;`` in the :ref:`configuration file <configuration>`. The "Labels"
+   tab and menu are hidden then.
+
+.. note:: The mail server must allow custom keywords on messages. Most IMAP servers like Dovecot do.
+
+
 Creating e-mail signatures or templates
 ---------------------------------------
 
