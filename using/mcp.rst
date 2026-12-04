@@ -140,3 +140,49 @@ Tool                Description
 ``email_draft``     Save a message as a draft in the Drafts folder. It's not sent: you check and send it in
                     GroupOffice.
 =================== =======================================================================================
+
+.. _mcp-documents:
+
+Text documents
+--------------
+
+When the :ref:`OnlyOffice <onlyoffice-install>` module is installed and you select "All files", the assistant can also
+read and change text documents, like docx and odt files:
+
+=================== =======================================================================================
+Tool                Description
+=================== =======================================================================================
+``document_read``   Read a document: its text, its paragraphs and tables, its comments and the tracked
+                    changes.
+``document_edit``   Change text, add paragraphs, insert images and add comments. Only when the assistant
+                    may change files.
+=================== =======================================================================================
+
+The assistant never changes a document silently:
+
+- Every change is a tracked change and every comment has the assistant as author, for example
+  "Claude (for John Smith)". You accept or reject the changes in the editor.
+- It can only change a document that you may change yourself, and not a document that someone locked.
+- It can only insert an image that is a file in GroupOffice that you may read: a PNG, JPEG, GIF or BMP image of at
+  most 4 MB. An assistant that made or found an image saves it in your files first.
+
+Where the assistant works depends on who has the document open:
+
+You have it open
+   The assistant works in your editor. You see the changes appear, and so do the other people in the document. This
+   needs "Plugins" turned on in the settings of the OnlyOffice module.
+
+Nobody has it open
+   The document server changes the stored file and saves it as a new version, so the earlier version stays in the
+   version history. The changes are only saved when all of them succeed: otherwise nothing is changed. Only docx and
+   odt files can be changed this way; other text documents can only be read. While the document server works on the
+   file, it's locked and others open it read-only.
+
+Only other people have it open
+   The assistant can't change or read it. Open the document yourself, or try again when it's closed.
+
+After the last person closes a document, the editor may still be saving it for a few minutes. Until then, the assistant
+can't use the document unless you open it.
+
+.. note:: Euro-Office can't change odt files that nobody has open for the assistant: it can't mark the changes as the
+   assistant's. Open the odt file in the editor and ask again, or use ONLYOFFICE.

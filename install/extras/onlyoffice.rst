@@ -43,6 +43,22 @@ choose :ref:`'Open with...' <files-open-with>`.
    package you have to do this manually.
    :ref:`Example configuration can be found here. <webserver-aliases>`
 
+.. _onlyoffice-assistants-install:
+
+AI assistants
+~~~~~~~~~~~~~
+
+With the :ref:`MCP server <mcp>` module, the AI assistant of a user can read and change text documents, see
+:ref:`Text documents <mcp-documents>`. This needs:
+
+- The MCP server module, and permission for the user to use it.
+- "Plugins" turned on in the settings of this module, so the assistant can work in the editor of the user. Without
+  it, the assistant can only work on documents that nobody has open.
+- A document server that can reach the URL of GroupOffice, like it must for opening documents. For documents that
+  nobody has open, it downloads a script and the file from GroupOffice with a link that works for 5 minutes.
+
+Every read, change and refusal of an assistant is logged in the database table ``documentserver_audit``.
+
 .. _onlyoffice-guests-install:
 
 Guests without an account
