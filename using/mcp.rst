@@ -188,3 +188,24 @@ can't use the document unless you open it.
 
 .. note:: Euro-Office can't change odt files that nobody has open for the assistant: it can't mark the changes as the
    assistant's. Open the odt file in the editor and ask again, or use ONLYOFFICE.
+
+Spreadsheets and presentations
+------------------------------
+
+The assistant can also read spreadsheets (xlsx) and presentations (pptx) and comment on them:
+
+========================= =================================================================================
+Tool                      Description
+========================= =================================================================================
+``spreadsheet_read``      Read the sheets of a spreadsheet: the values of a range of cells, the text the
+                          cells show, their formulas and the comments with their replies.
+``spreadsheet_comment``   Add a comment to a cell that has no comment yet. Only when the assistant may
+                          change files.
+``presentation_read``     Read the slides of a presentation: the text of their shapes and tables, their
+                          notes and the comments with their replies.
+``presentation_comment``  Add a comment to a slide. Only when the assistant may change files.
+========================= =================================================================================
+
+Spreadsheets and presentations have no tracked changes, so the assistant doesn't change cells or slides: it only adds
+comments, with the assistant as author. It can't reply to comments or resolve them in spreadsheets and presentations.
+It works in your editor or in the stored file in the same way as for text documents.
