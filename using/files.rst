@@ -182,6 +182,41 @@ Edit Text Documents, Spreadsheets and Presentations online in your browser.
 
 For installing read the :ref:`OnlyOffice installation page. <onlyoffice-install>`
 
+.. _onlyoffice-guests:
+
+Inviting guests
+^^^^^^^^^^^^^^^
+
+You can invite people who don't have a GroupOffice account to open a document in the browser, for example a customer
+who reviews a contract. They get an e-mail with a link and don't need to log in.
+
+To invite someone, right click on the file and choose "Share" -> "Invite guests". This is only possible for documents
+that the editor can edit, in a folder where you have write permission.
+
+- **E-mail**: the address that gets the link.
+- **Permission**: "Can edit", "Can suggest changes", "Can comment" or "Can view". "Can suggest changes" turns on
+  track changes, so you can accept or reject what the guest changed. Spreadsheets and presentations don't track
+  changes, so there the guest can only comment.
+- **Link works until**: the link stops working after this day. Leave it empty for a link that works until you
+  revoke it.
+- **Password (optional)**: the guest must enter it before the document opens. It isn't in the e-mail, so tell the
+  guest yourself.
+
+The guest enters their name when they open the link. Their changes and comments are shown with that name. Guests
+can always download and print the document.
+
+A guest can never do more than you can do with the file. If you can only read the file later, the guest can only
+view it, and if you lose access to the file, so does the guest.
+
+The dialog lists who you invited, whether they opened the document and when. In the more options menu (⋮) of an
+invite:
+
+- **Send the link again** sends a new link. The old link stops working, and the guest is disconnected if they have
+  the document open.
+- **Revoke** ends the guest's access at once. The guest is disconnected and the link doesn't work anymore.
+
+Changes that guests make are saved as new versions of the file, owned by the person who invited them.
+
 WebDAV
 ~~~~~~
 

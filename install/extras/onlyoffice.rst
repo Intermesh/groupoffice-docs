@@ -43,5 +43,25 @@ choose :ref:`'Open with...' <files-open-with>`.
    package you have to do this manually.
    :ref:`Example configuration can be found here. <webserver-aliases>`
 
+.. _onlyoffice-guests-install:
 
+Guests without an account
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Users can invite people without a GroupOffice account to open a document, see :ref:`Inviting guests <onlyoffice-guests>`.
+This needs:
+
+- A secret (JWT) configured in the settings of the module and in the document server. Without it, guests can't be
+  invited.
+- Working e-mail settings, because the link is sent by e-mail from the system e-mail address. When the e-mail can't be
+  sent, no invite is made.
+- A GroupOffice URL that the guests can reach. Guests open ``/api/page.php/community/documentserver/guest/...``.
+
+The editor works with ONLYOFFICE and with Euro-Office. The settings page of the module shows which document server
+was detected, its version, and how many people can work in documents at the same time. When that limit is reached,
+a guest sees a message to try again later.
+
+A guest never gets more than the user who invited them can do with the file at that moment. Only a hash of the link's
+secret is stored. Creating, sending again and revoking an invite, opening a document as a guest, failed attempts and
+the connections of guests are logged in the database table ``documentserver_audit``.
 
