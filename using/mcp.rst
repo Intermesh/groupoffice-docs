@@ -152,10 +152,12 @@ read and change text documents, like docx and odt files:
 =================== =======================================================================================
 Tool                Description
 =================== =======================================================================================
-``document_read``   Read a document: its text, its paragraphs and tables, its comments and the tracked
-                    changes.
-``document_edit``   Change text, add paragraphs, insert images and tables, add and delete rows of tables, and
-                    add comments. Only when the assistant may change files.
+``document_read``   Read a document: its text, its paragraphs with their styles, its tables, its comments with
+                    their replies and the tracked changes.
+``document_edit``   Change and delete text and paragraphs, add paragraphs, headings and lists, make text bold,
+                    italic, underlined or struck out, add links, insert images and tables, add and delete rows
+                    of tables, add comments, and reply to comments or resolve them. Only when the assistant may
+                    change files.
 =================== =======================================================================================
 
 The assistant never changes a document silently:
