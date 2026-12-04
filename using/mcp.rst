@@ -154,8 +154,8 @@ Tool                Description
 =================== =======================================================================================
 ``document_read``   Read a document: its text, its paragraphs and tables, its comments and the tracked
                     changes.
-``document_edit``   Change text, add paragraphs, insert images and add comments. Only when the assistant
-                    may change files.
+``document_edit``   Change text, add paragraphs, insert images and tables, add and delete rows of tables, and
+                    add comments. Only when the assistant may change files.
 =================== =======================================================================================
 
 The assistant never changes a document silently:
