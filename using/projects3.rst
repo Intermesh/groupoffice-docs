@@ -4,6 +4,10 @@ Projects and time tracking
 ==========================
 
 With the projects module you can easily manage project information in one place and keep track of worked hours, tasks, costs and billing.
+Please note that this is the third version of the Projects module.
+
+.. note:: For the sake of readability, when we refer to the projects module, we mean the third version. At the time of
+    this writing, we still support Projects2 with bug fixes and security patches, but no new features are being added.
 
 .. figure:: /_static/using/projects3/projects3.png
    :width: 100%
@@ -18,13 +22,40 @@ The projects module supports:
 - :ref:`sharing`
 - :ref:`files`
 
-Business setup
+Getting Started
 ---------------
+
+Business setup
+^^^^^^^^^^^^^^
 
 When you start using the projects module and you want to track time you must setup the business and employees.
 
 Go to **System setting** -> **Business** and configure using the :ref:`business documentation <business>`. If you don't set this
 up you can't add project resources and **they can't track time**.
+
+Migrating from Projects2
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you have used Projcets2 in the past, you can migrate your projects, templates, custom fields, statuses and tasks to
+the new projects module. Both modules need to be enabled.
+
+There are two ways to perform the migration: from within the application and from the CLI.
+
+In the application, you must log in as an administrator user. In the Projects2 module, on top of the projects list, a
+button labeled 'Migrate!' is available. Clicking it will start the migration in the background. When the migration is done,
+you get an alert message. Migrations can take a long time, so please be patient.
+
+If you want more control or you need to do some troubleshooting, you can also perform the migration from the CLI. In order
+to do that, you need root access to the webserver. Navigate to the GroupOffice installation directory (commonly
+``/usr/share/groupoffice``) and run the following command::
+
+    sudo -u www-data php ./cli.php business/projects3/Migrate/run
+
+There is a safe-guard that will prevent a project to be migrated multiple times. In other words, you can perform the
+migration multiple times without getting duplicate projects.
+
+If you have installed and configured the old time registration module, the migrator will also install the newer registration
+module and migrate the registered hours. 
 
 Creating a project
 ------------------
