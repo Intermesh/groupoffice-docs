@@ -37,3 +37,5 @@ You can find some example PHP scripts to use the JMAP API here:
 https://github.com/Intermesh/groupoffice/tree/master/www/go/modules/community/apikeys/examples
 
 You can of course use any programming language with the JMAP API.
+
+To create support tickets from a form on your website, see :ref:`support-website-form`.

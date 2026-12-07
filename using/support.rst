@@ -50,6 +50,7 @@ There are roughly three ways to enter a ticket:
 1. Send an email to a certain mailbox;
 2. Create one manually from within the Support module;
 3. Create one manually from within the Help module;
+4. Submit a form on your website.
 
 
 Help module
@@ -62,6 +63,18 @@ user can see their own submitted tickets. Entering a new ticket is as easy as cl
    :width: 100%
 
    Submit a support request from within GroupOffice
+
+
+Form on your website
+````````````````````
+
+A support form on your website can create tickets through the API, for example with the example plugin for WordPress.
+Visitors don't need a GroupOffice account: like with e-mail, they are matched to an existing user or contact, or added
+as a contact. Their message and attachments are the first comment of the ticket, so it looks like a ticket that was sent
+by e-mail. This needs version 26.0.67 or newer.
+
+The form needs an API key of a separate user, with only permission to create tickets in one support list. Developers
+can read how to set it up in :ref:`support-website-form`.
 
 
 Usage by ticket agents
