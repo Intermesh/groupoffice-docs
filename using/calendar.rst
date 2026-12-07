@@ -29,6 +29,8 @@ The user can be given the following permissions on the module
 | Change resources  | Ability to manage resources and resource groups.        |
 +-------------------+---------------------------------------------------------+
 
+.. _calendar-types:
+
 Calendar Types
 --------------
 
@@ -78,6 +80,29 @@ You can subscribe to shared calendars via the more options menu (⋮) next to ca
    :width: 50%
 
 You can unsubscribe at any time via the more options menu (⋮) next to the calendar.
+
+.. _calendar-creator-notifications:
+
+Notifications of the creator
+----------------------------
+
+Notifications (reminders) are personal: each user sets their own. In a calendar that several users share, you
+can get the notifications that the creator of an event set instead of your own default notifications. Turn on
+"Use the notifications of the creator" in the settings of the calendar, below "Default notifications". This is a
+setting per user, so it only changes your own notifications. Users who may only read the calendar can turn it on too.
+
+* It's on by default for :ref:`shared calendars <calendar-types>`, which have no owner, like a team calendar. It's off
+  by default for owned calendars, like personal calendars, and for resources.
+* When the creator changes the notification or someone moves the event, your notification moves with it.
+* When you set a notification on the event yourself, yours is used.
+* When the creator didn't set a notification, you get your own default notifications.
+* In an owned calendar you get the notifications of the owner. A notification that someone sets when they create an
+  event in that calendar goes to the owner (see the note at :ref:`Reminder <calendar-reminder>`). The option is hidden for the
+  owner.
+* The notifications are also sent to phones that synchronize with CalDAV or ActiveSync.
+
+.. note:: When you change the setting, the notifications of existing events change right away in GroupOffice. A phone
+   gets the new notifications of an existing event when that event changes next.
 
 Add remote calendar
 -------------------
@@ -390,10 +415,12 @@ color. The checkbox is to show/hide the event on the calendar. The above form wi
 If the needed rule is not in the list or the user would like to specify an end time, click Customize for more options
 Invite people / Add resources: see below
 
-**Reminder**: available options would depend in the chosen calendar and whether the event is all day or not.
+.. _calendar-reminder:
+
+**Reminder**: available options depend on the chosen calendar and whether the event is all day or not.
 The calendar default is the default for new events. Users can set this to None (no reminder) or pick a different time.
-Reminders are set per user. Another user with access to the event will not have the reminder set but they can choice to
-set a reminder for themselves.
+Reminders are set per user. Another user with access to the event gets their own default reminder, but they can choose
+to set a reminder for themselves, or to get the reminders of the creator (see :ref:`calendar-creator-notifications`).
 
 .. note:: When user A schedules an event on behalf of user B (By creating an event in user B's calendar), reminders will
    also be created for user B. But only when not using the default. When default is selected it will use user B's
