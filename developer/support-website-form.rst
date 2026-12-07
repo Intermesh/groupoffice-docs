@@ -114,13 +114,8 @@ Create both in one request. The comment refers to the new ticket with a result r
 Check ``notCreated`` in both responses. The calls are not one transaction: when the comment is refused, the ticket
 exists without its message. Log the ticket ID then, because the API user can't delete it.
 
-The text of the comment is HTML. Escape the text of the visitor and convert line breaks to ``<br>``.
-
-GroupOffice refuses a comment that looks like a script, also when it's escaped or encoded. For example, the escaped text
-``&lt;script&gt;`` and ``%3Cscript%3E`` are refused, and so is ``javascript:`` in plain text. A customer who pastes code
-or an error message would then lose their message. The WordPress plugin prevents this: it replaces ``<`` and ``>`` with
-the look-alikes ``‹`` and ``›``, and puts a zero-width space in ``javascript:``, ``style=`` and encoded characters like
-``%3C``.
+The text of the comment is HTML. Escape the text of the visitor and convert line breaks to ``<br>``. Code that a customer
+pastes, like ``<script>``, then shows as text. GroupOffice also removes scripts and event handlers from the HTML.
 
 Who is notified
 ---------------
