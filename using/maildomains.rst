@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage Dovecot mail domains, mailboxes, aliases and quotas with the GroupOffice Mail domains module, and run DNS checks to verify domain records.
+
 .. _maildomains:
 
 Mail domain management

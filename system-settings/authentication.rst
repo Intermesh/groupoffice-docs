@@ -1,3 +1,6 @@
+.. meta::
+   :description: GroupOffice authentication settings: password length, auto logout, two-factor authentication, IP restrictions, LDAP, IMAP, CORS and API user creation.
+
 .. _authentication:
 
 Authentication

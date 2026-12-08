@@ -1,3 +1,6 @@
+.. meta::
+   :description: Remove obsolete database tables left behind by deprecated or replaced GroupOffice modules after upgrades, with DROP TABLE statements listed per version.
+
 .. _cleanup_database:
 
 Cleanup database

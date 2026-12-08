@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install GroupOffice manually from the tarball source: set up Apache aliases for DAV, ActiveSync and office integrations and configure CGI or FastCGI auth.
+
 Manual from Tarball 
 -------------------
 

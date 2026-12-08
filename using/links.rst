@@ -1,3 +1,6 @@
+.. meta::
+   :description: Link e-mails, contacts, tasks, projects, events, notes and files to each other in GroupOffice, and view, browse, describe and delete those links.
+
 
 .. _links:
  

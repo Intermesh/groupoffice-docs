@@ -1,3 +1,6 @@
+.. meta::
+   :description: The GroupOffice manual: user, administrator, self-hosting and developer documentation for the open-source groupware and CRM application.
+
 GroupOffice manual
 ===================
 

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install and configure imapproxy to cache IMAP connections for GroupOffice webmail, update e-mail accounts to use it and keep Managesieve working.
+
 IMAP proxy
 ==========
 

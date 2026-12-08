@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage projects and time tracking in GroupOffice: business setup, migration from Projects2, milestones, tasks, invoicing, purchases and reports.
+
 .. _projects:
 
 Projects and time tracking

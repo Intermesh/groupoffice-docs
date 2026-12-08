@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use the GroupOffice calendar: schedule meetings, send invites, share and subscribe to calendars, import and export events, and book resources like rooms.
+
 Calendar
 ========
 

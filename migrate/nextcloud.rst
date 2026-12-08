@@ -1,3 +1,6 @@
+.. meta::
+   :description: Step-by-step guide to switch from Nextcloud to GroupOffice: migrate users, e-mail, calendars, contacts and files to your GroupOffice installation.
+
 Switch from Nextcloud to GroupOffice
 =====================================
 

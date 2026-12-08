@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage files in GroupOffice: share folders and files, invite guests, edit documents online with Collabora, Office Online or OnlyOffice, and use WebDAV.
+
 .. _files:
 
 Files

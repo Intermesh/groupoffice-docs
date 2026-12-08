@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect GroupOffice to an OnlyOffice server to edit text documents, spreadsheets and presentations in the browser, with AI assistants and guest access.
+
 .. _onlyoffice-install:
 
 OnlyOffice

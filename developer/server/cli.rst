@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create command line interface controllers in a GroupOffice module and run them with cli.php or Docker, including calling JMAP methods from the CLI.
+
 .. _cli:
 
 Command Line Interface

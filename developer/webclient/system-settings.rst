@@ -1,3 +1,6 @@
+.. meta::
+   :description: Add system settings and user settings panels for a GroupOffice module to the webclient, using the address book module as an example in module.js.
+
 System settings
 ===============
 

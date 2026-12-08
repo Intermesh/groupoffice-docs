@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use the GroupOffice privacy tools to help with GDPR compliance: automatically move stale contacts to a trash address book and review them before deletion.
+
 .. _gdpr:
 
 Privacy tools

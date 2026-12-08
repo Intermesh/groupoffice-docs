@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage employee leave hours with the GroupOffice holidays module: set yearly credits, working weeks, leave types and special leave, and approve requests.
+
 .. _holidays:
 
 Holidays

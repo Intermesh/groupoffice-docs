@@ -1,3 +1,6 @@
+.. meta::
+   :description: Enable two-factor authentication for Exchange ActiveSync devices in GroupOffice, so new devices must be approved by logging in before they can sync.
+
 2-Factor authentication for Exchange ActiveSync
 ===============================================
 

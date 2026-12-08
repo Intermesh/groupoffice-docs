@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect an iPhone or iPad to GroupOffice with ActiveSync to synchronize notes, calendar, contacts, e-mail and tasks, and access files using WebDAV.
+
 iOS (iPhone or iPad)
 ====================
 

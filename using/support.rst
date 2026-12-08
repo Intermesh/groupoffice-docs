@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage support requests with the GroupOffice Support module: roles, tickets from e-mail, the Help module, website forms, ticket types, statuses and setup.
+
 .. _support:
 
 Support

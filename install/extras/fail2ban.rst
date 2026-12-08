@@ -1,3 +1,6 @@
+.. meta::
+   :description: Configure Fail2ban filters and jails to block IP addresses after repeated failed GroupOffice logins or lost password requests, including the mailserver.
+
 Fail2ban
 ========
 

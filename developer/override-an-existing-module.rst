@@ -1,3 +1,6 @@
+.. meta::
+   :description: Tutorial on overriding an existing GroupOffice module on the server and in the webclient, for both the JMAP framework and legacy ActiveRecord modules.
+
 
 Override an existing module
 ===========================

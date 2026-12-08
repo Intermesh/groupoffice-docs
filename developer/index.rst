@@ -1,3 +1,6 @@
+.. meta::
+   :description: Developer documentation for GroupOffice: tutorials for server and GOUI modules, server and webclient API references, the JMAP API and integrations.
+
 .. _developer:
 
 Developer

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Troubleshoot GroupOffice: reset a lost admin password, finish upgrades, find client-side and server-side errors, debug ActiveSync and ask for support.
+
 Troubleshooting
 ===============
 

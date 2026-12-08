@@ -1,3 +1,6 @@
+.. meta::
+   :description: Configure the GroupOffice Jitsi Meet module with your Jitsi server URL and optional app secret to add video meeting links to calendar events.
+
 .. _jitsimeet:
 
 ==========

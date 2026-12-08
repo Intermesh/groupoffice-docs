@@ -1,3 +1,6 @@
+.. meta::
+   :description: General guide to switch to GroupOffice from other software: migrate users, e-mail with imapsync, calendars, contacts and files.
+
 Switch to GroupOffice from other software
 ==========================================
 

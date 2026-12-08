@@ -1,3 +1,6 @@
+.. meta::
+   :description: The GroupOffice Tickets module has been replaced by the Support module. Find the old Tickets documentation in an older version of the manual.
+
 .. _Tickets:
 
 Tickets

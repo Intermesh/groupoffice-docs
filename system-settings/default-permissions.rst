@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage the default permissions new GroupOffice items get, and add groups to or reset permissions on all existing items such as calendars.
+
 .. _default-permissions:
 
 Default permissions

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use the GroupOffice JMAP API from third-party software: create an API key, browse the available API methods and find example PHP scripts using cURL.
+
 
 JMAP API
 ==========

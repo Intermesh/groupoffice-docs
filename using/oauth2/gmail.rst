@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create OAuth client credentials in the Google API dashboard and configure GroupOffice to connect your Gmail account securely with OAuth2.
+
 
 .. _gmail:
 

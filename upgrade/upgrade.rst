@@ -1,3 +1,6 @@
+.. meta::
+   :description: Plan a GroupOffice upgrade: the supported incremental upgrade path between versions, prerequisites, backups and how to get an updated license key.
+
 .. _upgrade:
 
 Upgrade

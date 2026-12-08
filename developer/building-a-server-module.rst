@@ -1,3 +1,6 @@
+.. meta::
+   :description: Tutorial for building a GroupOffice server module: entity and property models, JMAP controllers, filters, translations, installation, upgrades and ACLs.
+
 
 .. _server_module:
 

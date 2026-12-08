@@ -1,5 +1,8 @@
 :orphan:
 
+.. meta::
+   :description: Overview of the GroupOffice user manual for end users, covering account settings, device sync, groupware modules such as e-mail and calendar, and pro modules.
+
 .. _user-manual:
 
 User manual

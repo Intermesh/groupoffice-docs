@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create GroupOffice support tickets from a form on your website with the JMAP API: set up an API user, find or add the customer, upload files, post the ticket.
+
 .. _support-website-form:
 
 Support form on a website

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Upload Word, Excel and OpenDocument templates in GroupOffice and create documents for contacts, organizations or projects with template variables filled in.
+
 Document templates
 ==================
 

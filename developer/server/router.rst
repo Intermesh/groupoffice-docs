@@ -1,3 +1,6 @@
+.. meta::
+   :description: The three routers in GroupOffice: the JMAP router that maps method calls to controllers, the command line router and the download router for blobs.
+
 Router
 ======
 

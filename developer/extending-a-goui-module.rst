@@ -1,3 +1,6 @@
+.. meta::
+   :description: Extend a GOUI webclient module in GroupOffice with access control: add a review dialog to albums and show reviews that other users have shared.
+
 .. _extend_goui_module:
 
 Extending a GOUI webclient module

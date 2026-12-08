@@ -1,3 +1,6 @@
+.. meta::
+   :description: GroupOffice maintenance tools: system and database checks, search index rebuilds, filesystem sync, cache resets and their command line equivalents.
+
 Tools
 =====
 

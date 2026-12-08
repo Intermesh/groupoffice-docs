@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect GroupOffice to external CalDAV servers such as iCloud, Google Calendar or Nextcloud for two-way calendar synchronization with the CalDAV client.
+
 .. _davclient:
 
 CalDAV Client

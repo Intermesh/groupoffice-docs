@@ -1,3 +1,6 @@
+.. meta::
+   :description: Add approval steps to items in GroupOffice with the Workflow module: create workflow processes, attach them to files or invoices, and approve or decline.
+
 
 .. _workflow:
 

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Add user account settings to a GroupOffice module on the server by extending the User entity with a property model that stores per-user preferences.
+
 .. _server-account-settings:
 
 Account settings

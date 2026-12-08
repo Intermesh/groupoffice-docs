@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect GroupOffice to a Collabora Online server with the Office Online module so users can co-edit office documents in the browser from the Files module.
+
 .. _collabora-online-install:
 
 Collabora Online

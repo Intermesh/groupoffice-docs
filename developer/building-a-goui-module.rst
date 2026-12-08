@@ -1,3 +1,6 @@
+.. meta::
+   :description: Tutorial for building a GroupOffice webclient module in GOUI and TypeScript: filter panel, main grid, detail panel and dialog windows for a music module.
+
 .. _goui_module:
 
 Building a webclient module in GOUI

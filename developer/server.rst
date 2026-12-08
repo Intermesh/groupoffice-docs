@@ -1,3 +1,6 @@
+.. meta::
+   :description: Overview of the GroupOffice server API: CLI, database abstraction layer, ORM, events, filters, blobs, custom fields, router and module settings.
+
 Server API
 ==========
 

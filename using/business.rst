@@ -1,3 +1,6 @@
+.. meta::
+   :description: Set up businesses in GroupOffice Professional: add activities, manage employees, work schedules and hourly rates used by projects and time registration.
+
 .. _business:
 
 Business

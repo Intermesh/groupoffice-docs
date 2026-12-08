@@ -1,3 +1,6 @@
+.. meta::
+   :description: Custom fields in the GroupOffice webclient work automatically. Learn how to filter when field sets show in dialogs and override the field set dialog.
+
 Custom fields
 =============
 

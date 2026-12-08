@@ -1,3 +1,6 @@
+.. meta::
+   :description: Overview of GroupOffice System Settings for administrators: general, appearance, authentication, permissions, custom fields, users, groups, modules and tools.
+
 System settings
 ===============
 

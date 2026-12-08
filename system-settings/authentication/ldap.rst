@@ -1,3 +1,6 @@
+.. meta::
+   :description: Authenticate and auto-create GroupOffice users and e-mail accounts with an LDAP or Active Directory server: server profiles, user queries, sync and mapping.
+
 .. _ldap:
 
 LDAP

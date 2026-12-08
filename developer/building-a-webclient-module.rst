@@ -1,3 +1,6 @@
+.. meta::
+   :description: Deprecated ExtJS tutorial for a GroupOffice webclient module: genre filter, artist grid, combo box, dialog, detail view, CSS overrides and custom fields.
+
 .. _webclient_module:
 
 .. warning:: This tutorial is deprecated. As we move away from ExtJS, we would advise you to use :ref:`GOUI <goui_module>` instead.

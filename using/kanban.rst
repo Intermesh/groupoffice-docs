@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use the GroupOffice Kanban module to build boards with custom columns, a filtered backlog and cards based on tasks, support tickets and projects.
+
 Kanban
 ======
 

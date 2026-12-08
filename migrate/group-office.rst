@@ -1,3 +1,6 @@
+.. meta::
+   :description: Move a GroupOffice installation to a new server: back up the data folder and database, transfer them and restore the configuration on the new server.
+
 Migrate GroupOffice to a new server
 ====================================
 

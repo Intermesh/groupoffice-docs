@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create quotes, orders and invoices with the GroupOffice finance module: set up books and templates, manage payments, debtors, contracts and payment providers.
+
 .. _finance:
 
 Finance

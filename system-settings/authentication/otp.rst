@@ -1,3 +1,6 @@
+.. meta::
+   :description: Set up two-factor authentication in GroupOffice with an OTP authenticator app, and enforce 2FA for specific user groups as an administrator.
+
 .. _otp:
 
 One-Time-Password Authentication

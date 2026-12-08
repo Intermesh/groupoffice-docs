@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect a Mac to GroupOffice: edit files with the GroupOffice Assistant, mount files via WebDAV, and synchronize calendar, contacts and e-mail.
+
 MacOS
 =====
 

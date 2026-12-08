@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect an Android phone or tablet to GroupOffice with ActiveSync and synchronize your calendar, contacts and e-mail, following step-by-step instructions.
+
 Android
 =======
 

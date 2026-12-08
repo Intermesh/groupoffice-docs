@@ -1,3 +1,6 @@
+.. meta::
+   :description: Reference for the GroupOffice template syntax used in newsletters, reports and invoices: variables, assign, config, if-else, each loops and filters.
+
 .. _templates:
 
 Templates

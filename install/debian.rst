@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install GroupOffice on Debian or Ubuntu with the APT packages, and set up the mailserver, TLS with Let's Encrypt, anti-spam, Fail2ban and documents.
+
 .. _install-debian:
 
 Installation on Debian or Ubuntu

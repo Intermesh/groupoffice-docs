@@ -1,3 +1,6 @@
+.. meta::
+   :description: Integrate Rocket.Chat with GroupOffice to chat with your team in channels, share files and start video conferences, using GroupOffice to log in.
+
 Rocket Chat
 ===========
 

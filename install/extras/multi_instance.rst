@@ -1,3 +1,6 @@
+.. meta::
+   :description: Host multiple GroupOffice instances on one server: enable the multi instance module, create, delete and restore instances, set defaults and use CLI tools.
+
 .. _multi-instance:
 
 Multi Instance

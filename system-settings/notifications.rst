@@ -1,3 +1,6 @@
+.. meta::
+   :description: Configure the SMTP server GroupOffice uses for outgoing notification e-mail, send a test message, and redirect all mail to one address for debugging.
+
 Notifications
 =============
 

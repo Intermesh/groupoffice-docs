@@ -1,3 +1,6 @@
+.. meta::
+   :description: Register entities in a GroupOffice webclient module so they sync with the server, define link windows and detail views, and use EntityStore and Store.
+
 .. _entities:
 
 Entities

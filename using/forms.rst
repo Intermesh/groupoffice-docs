@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create questionnaires with the GroupOffice forms module: manage form books, add fields, select participants from the address book and send invitations.
+
 .. _forms:
 
 Forms Module

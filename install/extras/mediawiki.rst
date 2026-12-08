@@ -1,3 +1,6 @@
+.. meta::
+   :description: Let users log in to MediaWiki with their GroupOffice account using OpenID Connect, the PluggableAuth extension and an OAuth 2.0 client in GroupOffice.
+
 .. _media-wiki:
 
 MediaWiki

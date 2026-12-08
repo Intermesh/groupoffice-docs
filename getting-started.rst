@@ -1,3 +1,6 @@
+.. meta::
+   :description: First steps for GroupOffice administrators: migrate from another system, set up e-mail, install modules, create user groups and users, and configure sync.
+
 .. _getting-started:
 
 Getting started

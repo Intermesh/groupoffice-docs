@@ -1,3 +1,6 @@
+.. meta::
+   :description: Learn how permissions work in GroupOffice: read, create, write, delete and manage levels, sharing items with users and groups, and shared address books.
+
 .. _sharing:
 
 Sharing
