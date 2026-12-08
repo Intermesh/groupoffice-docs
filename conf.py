@@ -40,7 +40,7 @@ release = ''
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
-extensions = ['sphinx_copybutton']
+extensions = ['sphinx_copybutton', 'sphinx_sitemap']
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
@@ -76,6 +76,15 @@ pygments_style = 'sphinx'
 # a list of builtin themes.
 #
 html_theme = 'sphinx_rtd_theme'
+
+# Production URL of the docs. Sphinx adds a <link rel="canonical"> to every page
+# with it, and sphinx-sitemap uses it for the URLs in sitemap.xml.
+html_baseurl = 'https://www.group-office.com/docs/latest/'
+
+# Without this, sphinx-sitemap puts the language and version in front of
+# every URL (en/...).
+sitemap_url_scheme = '{link}'
+sitemap_excludes = ['search.html', 'genindex.html']
 
 # Theme options are theme-specific and customize the look and feel of a theme
 # further.  For a list of options available for each theme, see the
