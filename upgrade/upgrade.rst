@@ -57,4 +57,4 @@ When ready with the above continue by choosing your installation method:
    Debian / Ubuntu <debian>
    Docker <docker>
    Tarball <tarball>
-   Incremental on Debian <incremental-upgrades-on-debian>
+   Incremental on Debian <incremental-upgrades>

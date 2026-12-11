@@ -32,7 +32,7 @@ Table of contents
 
    install/install
    upgrade/upgrade
-   upgrade/incremental-upgrades-on-debian
+   upgrade/incremental-upgrades
    maintenance/backup
    maintenance/cleanup
    migrate/index
