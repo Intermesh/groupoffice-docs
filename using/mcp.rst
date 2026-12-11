@@ -1,10 +1,10 @@
 .. meta::
-   :description: Connect AI assistants like Claude and ChatGPT to GroupOffice with the MCP server module: install it, connect assistants, manage MCP keys and tools.
+   :description: AI assistants in GroupOffice: connect assistants like Claude and ChatGPT with the MCP server module, manage their access, MCP keys and tools.
 
 .. _mcp:
 
-MCP server
-==========
+AI assistants
+=============
 
 The MCP server module connects AI assistants, like Claude and ChatGPT, to GroupOffice with the
 `Model Context Protocol <https://modelcontextprotocol.io>`_. With it you can ask an assistant to, for example, find a
