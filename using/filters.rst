@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create reusable custom filters in GroupOffice with your own conditions, wildcards and sub groups, share them with other users and add input fields.
+
 .. _filters:
 
 Custom filters

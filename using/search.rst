@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use the GroupOffice global search in the top bar to find items across all modules, with automatic wildcards and quotes for exact phrase searches.
+
 Search
 ======
 

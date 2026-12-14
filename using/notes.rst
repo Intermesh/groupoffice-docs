@@ -1,3 +1,6 @@
+.. meta::
+   :description: The GroupOffice Notes module is a simple note taking tool that supports links, custom fields, comments, sharing with permissions and file attachments.
+
 .. _notes:
 
 

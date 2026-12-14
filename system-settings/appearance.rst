@@ -1,3 +1,6 @@
+.. meta::
+   :description: Upload your logo and set theme colors for light and dark mode on the GroupOffice Appearance page in System Settings, or create a custom theme.
+
 Appearance
 ==========
 

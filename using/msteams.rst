@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create an Azure app registration with API permissions and a client secret to generate Microsoft Teams meeting links in GroupOffice calendar events.
+
 .. _msteams:
 
 ===============

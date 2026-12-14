@@ -1,3 +1,6 @@
+.. meta::
+   :description: Guides for system administrators switching to GroupOffice from Google Workspace, Microsoft Office 365, Nextcloud or other software.
+
 .. _switch:
 
 Switching from another system

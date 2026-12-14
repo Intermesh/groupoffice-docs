@@ -1,3 +1,6 @@
+.. meta::
+   :description: Overview of the GroupOffice ORM: entity and property models, table mapping with defineMapping, working with entities and relations with ActiveRecord models.
+
 .. _orm:
 
 Object Relational Mapping

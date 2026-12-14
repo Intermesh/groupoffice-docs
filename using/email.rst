@@ -1,3 +1,6 @@
+.. meta::
+   :description: Set up and use GroupOffice e-mail: IMAP accounts, OAuth2, sharing accounts and folders, labels, signatures, templates, sieve filters, out of office and S/MIME.
+
 .. _email:
 
 

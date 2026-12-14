@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect Windows to GroupOffice: set up Outlook with ActiveSync for mail, calendar and contacts, and edit files with the GroupOffice Assistant or WebDAV.
+
 Windows
 =======
 

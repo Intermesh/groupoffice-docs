@@ -1,3 +1,6 @@
+.. meta::
+   :description: Upgrade GroupOffice on Debian or Ubuntu with APT, including major release upgrades, the mailserver, upgrading from 6.2 and unattended upgrades.
+
 Upgrading on Debian / Ubuntu
 ============================
 

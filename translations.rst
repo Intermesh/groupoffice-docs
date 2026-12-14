@@ -1,3 +1,6 @@
+.. meta::
+   :description: Languages available in GroupOffice, how to contribute translations with a CSV spreadsheet, and how to customize the translations of your installation.
+
 .. _translations:
 
 Translations

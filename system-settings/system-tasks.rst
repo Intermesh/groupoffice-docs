@@ -1,3 +1,6 @@
+.. meta::
+   :description: Schedule automated system tasks (cron jobs) in GroupOffice, such as reminders and garbage collection, and write the cron expressions that control when they run.
+
 System Tasks
 ============
 

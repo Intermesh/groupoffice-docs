@@ -1,3 +1,6 @@
+.. meta::
+   :description: Guides for system administrators to migrate a self-hosted GroupOffice installation to a new server or move an existing mail server to GroupOffice.
+
 .. _migrate:
 
 Migration

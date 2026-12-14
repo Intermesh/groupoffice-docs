@@ -1,3 +1,6 @@
+.. meta::
+   :description: Upgrade a GroupOffice Docker installation by following the instructions in the docker-groupoffice or docker-groupoffice-development repository.
+
 Docker
 ======
 

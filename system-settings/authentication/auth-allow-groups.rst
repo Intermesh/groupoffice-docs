@@ -1,3 +1,6 @@
+.. meta::
+   :description: Restrict GroupOffice logins per user group to specific IP addresses using wildcard patterns, and avoid locking out administrators.
+
 .. auth-allow-groups:
 
 Restrict access

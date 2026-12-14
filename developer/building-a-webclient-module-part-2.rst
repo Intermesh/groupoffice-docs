@@ -1,3 +1,6 @@
+.. meta::
+   :description: Deprecated ExtJS tutorial, part 2: add access control to a GroupOffice webclient module with a review store, review modal and shared reviews screen.
+
 Building a webclient module, part 2
 ===================================
 

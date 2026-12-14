@@ -1,3 +1,6 @@
+.. meta::
+   :description: Register an Azure Active Directory application and configure OAuth2 so GroupOffice can connect to Exchange Online e-mail over IMAP and SMTP.
+
 
 .. _azure:
 

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install, disable and delete GroupOffice modules, and set which user groups and users have access to each module through module permissions.
+
 .. _modules:
 
 Modules

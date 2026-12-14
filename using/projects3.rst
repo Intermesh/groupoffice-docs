@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage projects and time tracking in GroupOffice: business setup, migration from Projects2, milestones, tasks, invoicing, purchases and reports.
+
 .. _projects:
 
 Projects and time tracking
@@ -211,7 +214,7 @@ project resources and added a budget for the hours:
     Project finance with quote
 
 Create fixed price invoice
-``````````````````````````
+^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 When the quote is added the quoted amount will show up in the finance section. When creating an invoice from there you
 can choose the percentage of the quote you'd like to invoice:
@@ -243,7 +246,7 @@ Reporting
 The projects comes with time reports and financial reports.client
 
 Time report
-```````````
+^^^^^^^^^^^
 
 It's easy to view the time spent on projects. Go to a project and click the **View time entries** button from the finance
 section:
@@ -269,7 +272,7 @@ You can export the list to **CSV** or **Microsoft Excel** using the more options
 
 
 Finance report
-``````````````
+^^^^^^^^^^^^^^
 
 From the main projects view you can access the Finance report from the more options menu (⋮):
 

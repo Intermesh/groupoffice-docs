@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create GroupOffice document templates in .docx format with data tags that fill in contact, company and project data from linked items.
+
 Document templates
 ==================
 

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Migrate IMAP mailboxes to a new Postfix and Dovecot mail server managed by GroupOffice using imapsync and a script that creates mailboxes and users.
+
 Migrate email server
 ====================
 

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Write comments on GroupOffice items such as contacts, events, tasks, projects, invoices, files, folders and notes, and see which items support comments.
+
 .. _comments:
 
 Comments

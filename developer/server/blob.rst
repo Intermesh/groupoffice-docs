@@ -1,3 +1,6 @@
+.. meta::
+   :description: How the GroupOffice BLOB system stores uploaded files by hash, why BLOB ids need foreign keys for garbage collection, and how to upload and download.
+
 Binary Large Objects
 ====================
 

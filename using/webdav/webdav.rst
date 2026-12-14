@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect to GroupOffice files through WebDAV, for example from your Linux file browser or to synchronize Joplin note books with your GroupOffice.
+
 .. _using_webdav:
 
 WebDAV

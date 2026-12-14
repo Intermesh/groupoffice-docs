@@ -1,3 +1,6 @@
+.. meta::
+   :description: Run GroupOffice behind an nginx or Apache reverse proxy: forwarded headers, trusted proxies for the client IP address, timeouts and example configurations.
+
 .. _http-proxy:
 
 HTTP Proxy

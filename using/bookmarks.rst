@@ -1,3 +1,6 @@
+.. meta::
+   :description: Share bookmarks among users with the GroupOffice bookmarks module: organize them in categories, set permissions per category and show a bookmark as a module.
+
 Bookmarks
 =========
 

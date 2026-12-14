@@ -1,3 +1,6 @@
+.. meta::
+   :description: Change your GroupOffice account settings: avatar, password, two-factor authentication, profile, regional and theme options, working week and sync.
+
 .. _my-account:
 
 Account settings

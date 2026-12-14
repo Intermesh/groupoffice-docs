@@ -1,3 +1,6 @@
+.. meta::
+   :description: Best practices for GroupOffice webclient code: where the new go.* API lives, how to extend ExtJS components with initComponent, and where core overrides go.
+
 Best practice
 =============
 

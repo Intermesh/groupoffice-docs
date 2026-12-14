@@ -1,5 +1,8 @@
 :orphan:
 
+.. meta::
+   :description: Overview of the GroupOffice server architecture: the web server, MariaDB or MySQL database and Dovecot/Postfix mail server, and how to scale them.
+
 GroupOffice Architecture
 =========================
 

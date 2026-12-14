@@ -1,5 +1,8 @@
 :orphan:
 
+.. meta::
+   :description: Manage projects in the older GroupOffice Projects module: permission types, templates, statuses, employees, time tracking, hours approval and billing.
+
 Projects
 ========
 

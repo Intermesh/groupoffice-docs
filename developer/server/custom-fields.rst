@@ -1,3 +1,6 @@
+.. meta::
+   :description: Add custom fields support to an entity in a GroupOffice server module with install scripts and mapping, and get or set custom field values in PHP.
+
 Custom fields
 =============
 

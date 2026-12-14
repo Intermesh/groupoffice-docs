@@ -1,3 +1,6 @@
+.. meta::
+   :description: Extend GroupOffice entities with custom fields: create field sets and fields, set permissions, use filters, conditionally required fields and template fields.
+
 .. _custom-fields:
 
 Custom fields

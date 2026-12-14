@@ -1,5 +1,8 @@
 :orphan:
 
+.. meta::
+   :description: Synchronize Joplin note books with GroupOffice over WebDAV: prepare a folder in GroupOffice and enter the WebDAV sync settings in the Joplin app.
+
 .. _joplin:
 
 Synchronizing Joplin Note Books

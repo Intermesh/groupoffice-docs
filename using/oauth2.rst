@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install the GroupOffice OAuth2 client module, create a connection with client ID and secret, and set up e-mail accounts for Gmail or Microsoft Azure.
+
 OAuth2 Client
 =============
 

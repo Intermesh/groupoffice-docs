@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage GroupOffice users: set user defaults, add, import and export users, edit, archive or disable accounts, set disk quota and control user visibility.
+
 .. _users:
 
 Users

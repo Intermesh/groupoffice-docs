@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage tasks and task lists in the GroupOffice Tasks module: task list types, default task lists, sharing, adding and editing tasks and categories.
+
 .. _Tasks:
 
 

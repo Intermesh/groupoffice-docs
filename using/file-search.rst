@@ -1,3 +1,6 @@
+.. meta::
+   :description: Search the contents of Office documents, PDFs, saved e-mails and scanned images with the GroupOffice file search module, and configure indexing and OCR.
+
 File search
 ===========
 

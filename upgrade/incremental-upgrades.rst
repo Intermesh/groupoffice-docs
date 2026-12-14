@@ -1,3 +1,6 @@
+.. meta::
+   :description: Upgrade a very old GroupOffice version step by step to 26.0 on a new Debian server, switching PHP versions and upgrading each major release in turn.
+
 .. _incremental-upgrades-on-debian:
 
 Incremental Upgrades on Debian

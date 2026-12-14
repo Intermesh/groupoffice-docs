@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manage contacts and organizations in the GroupOffice address book: share address books, import and export CSV or vCard, use labels, groups and duplicate search.
+
 .. _address-book:
 
 Address book

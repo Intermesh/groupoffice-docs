@@ -1,3 +1,6 @@
+.. meta::
+   :description: Reference of all GroupOffice config.php options, plus recommended PHP and Apache settings, large file uploads, security, locked settings and branding.
+
 .. _configuration:
 
 Configuration file

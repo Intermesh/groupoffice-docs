@@ -1,3 +1,6 @@
+.. meta::
+   :description: The GroupOffice billing module has been replaced by the finance module. Find out where to read about finance or the older billing documentation.
+
 Billing
 =======
 

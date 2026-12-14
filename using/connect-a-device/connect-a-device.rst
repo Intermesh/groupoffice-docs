@@ -1,3 +1,6 @@
+.. meta::
+   :description: Synchronize contacts, calendars, notes, tasks, e-mail and files between GroupOffice and your phone, tablet or computer, and find your server hostname.
+
 .. _connect-a-device:
 
 Connect a device

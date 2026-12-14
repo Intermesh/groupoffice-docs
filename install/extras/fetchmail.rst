@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use fetchmail to collect mail from a remote POP3 catch-all mailbox and deliver it to local mailboxes on the GroupOffice mailserver.
+
 Use fetchmail with POP3 on a remote catch-all mailbox for local delivery
 ========================================================================
 

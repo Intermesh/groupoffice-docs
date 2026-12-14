@@ -1,3 +1,6 @@
+.. meta::
+   :description: Introduction to GOUI, the TypeScript user interface framework that replaces ExtJS in GroupOffice, with links to its documentation and the core library.
+
 .. _goui:
 
 

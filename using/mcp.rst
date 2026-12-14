@@ -1,7 +1,10 @@
+.. meta::
+   :description: AI assistants in GroupOffice: connect assistants like Claude and ChatGPT with the MCP server module, manage their access, MCP keys and tools.
+
 .. _mcp:
 
-MCP server
-==========
+AI assistants
+=============
 
 The MCP server module connects AI assistants, like Claude and ChatGPT, to GroupOffice with the
 `Model Context Protocol <https://modelcontextprotocol.io>`_. With it you can ask an assistant to, for example, find a
@@ -140,3 +143,72 @@ Tool                Description
 ``email_draft``     Save a message as a draft in the Drafts folder. It's not sent: you check and send it in
                     GroupOffice.
 =================== =======================================================================================
+
+.. _mcp-documents:
+
+Text documents
+--------------
+
+When the :ref:`OnlyOffice <onlyoffice-install>` module is installed and you select "All files", the assistant can also
+read and change text documents, like docx and odt files:
+
+=================== =======================================================================================
+Tool                Description
+=================== =======================================================================================
+``document_read``   Read a document: its text, its paragraphs with their styles, its tables, its comments with
+                    their replies and the tracked changes.
+``document_edit``   Change and delete text and paragraphs, add paragraphs, headings and lists, make text bold,
+                    italic, underlined or struck out, add links, insert images and tables, add and delete rows
+                    of tables, add comments, and reply to comments or resolve them. Only when the assistant may
+                    change files.
+=================== =======================================================================================
+
+The assistant never changes a document silently:
+
+- Every change is a tracked change and every comment has the assistant as author, for example
+  "Claude (for John Smith)". You accept or reject the changes in the editor.
+- It can only change a document that you may change yourself, and not a document that someone locked.
+- It can only insert an image that is a file in GroupOffice that you may read: a PNG, JPEG, GIF or BMP image of at
+  most 4 MB. An assistant that made or found an image saves it in your files first.
+
+Where the assistant works depends on who has the document open:
+
+You have it open
+   The assistant works in your editor. You see the changes appear, and so do the other people in the document. This
+   needs "Plugins" turned on in the settings of the OnlyOffice module.
+
+Nobody has it open
+   The document server changes the stored file and saves it as a new version, so the earlier version stays in the
+   version history. The changes are only saved when all of them succeed: otherwise nothing is changed. Only docx and
+   odt files can be changed this way; other text documents can only be read. While the document server works on the
+   file, it's locked and others open it read-only.
+
+Only other people have it open
+   The assistant can't change or read it. Open the document yourself, or try again when it's closed.
+
+After the last person closes a document, the editor may still be saving it for a few minutes. Until then, the assistant
+can't use the document unless you open it.
+
+.. note:: Euro-Office can't change odt files that nobody has open for the assistant: it can't mark the changes as the
+   assistant's. Open the odt file in the editor and ask again, or use ONLYOFFICE.
+
+Spreadsheets and presentations
+------------------------------
+
+The assistant can also read spreadsheets (xlsx) and presentations (pptx) and comment on them:
+
+========================= =================================================================================
+Tool                      Description
+========================= =================================================================================
+``spreadsheet_read``      Read the sheets of a spreadsheet: the values of a range of cells, the text the
+                          cells show, their formulas and the comments with their replies.
+``spreadsheet_comment``   Add a comment to a cell that has no comment yet. Only when the assistant may
+                          change files.
+``presentation_read``     Read the slides of a presentation: the text of their shapes and tables, their
+                          notes and the comments with their replies.
+``presentation_comment``  Add a comment to a slide. Only when the assistant may change files.
+========================= =================================================================================
+
+Spreadsheets and presentations have no tracked changes, so the assistant doesn't change cells or slides: it only adds
+comments, with the assistant as author. It can't reply to comments or resolve them in spreadsheets and presentations.
+It works in your editor or in the stored file in the same way as for text documents.

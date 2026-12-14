@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install and configure the IMAP authenticator module so users log in to GroupOffice with an IMAP server and get users and e-mail accounts created automatically.
+
 .. _imap-authentication:
 
 IMAP

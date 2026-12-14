@@ -1,3 +1,6 @@
+.. meta::
+   :description: Implement JMAP query filters for GroupOffice entities with defineFilters, including quick search, ACL permission level filters and filters added by modules.
+
 Filters
 =======
 

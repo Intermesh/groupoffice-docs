@@ -1,3 +1,6 @@
+.. meta::
+   :description: Send personalized newsletters with GroupOffice: set up SMTP accounts, build distribution lists from contacts, compose messages and use template tags.
+
 Newsletters
 ===========
 

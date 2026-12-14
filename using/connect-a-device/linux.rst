@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect Linux to GroupOffice: sync e-mail, contacts and calendars in Thunderbird, edit files with the GroupOffice Assistant and mount files via WebDAV.
+
 .. _connect-to-linux:
 
 

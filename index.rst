@@ -1,3 +1,6 @@
+.. meta::
+   :description: The GroupOffice manual: user, administrator, self-hosting and developer documentation for the open-source groupware and CRM application.
+
 GroupOffice manual
 ===================
 
@@ -29,7 +32,7 @@ Table of contents
 
    install/install
    upgrade/upgrade
-   upgrade/incremental-upgrades-on-debian
+   upgrade/incremental-upgrades
    maintenance/backup
    maintenance/cleanup
    migrate/index

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install and configure DokuWiki with the GroupOffice authentication plugin so that GroupOffice users can log in to the wiki with their own account.
+
 .. _dokuwiki:
 
 DokuWiki

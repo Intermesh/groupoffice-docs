@@ -1,3 +1,6 @@
+.. meta::
+   :description: How GroupOffice modules use events: entities fire save, delete and mapping events, and modules register listeners in Module.php to extend other entities.
+
 .. _events:
 
 Events

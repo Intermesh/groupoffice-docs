@@ -1,3 +1,6 @@
+.. meta::
+   :description: Configure general GroupOffice system settings: title, default language, URL, maintenance mode and the message shown on the login screen.
+
 General
 =======
 

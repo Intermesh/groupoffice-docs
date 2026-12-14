@@ -1,3 +1,6 @@
+.. meta::
+   :description: Learn what to back up in GroupOffice (config, database, data folder and mail), how to recover a backup and how to restore accidentally deleted items.
+
 Backup
 ======
 

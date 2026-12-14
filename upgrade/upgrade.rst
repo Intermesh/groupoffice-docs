@@ -1,3 +1,6 @@
+.. meta::
+   :description: Plan a GroupOffice upgrade: the supported incremental upgrade path between versions, prerequisites, backups and how to get an updated license key.
+
 .. _upgrade:
 
 Upgrade
@@ -54,4 +57,4 @@ When ready with the above continue by choosing your installation method:
    Debian / Ubuntu <debian>
    Docker <docker>
    Tarball <tarball>
-   Incremental on Debian <incremental-upgrades-on-debian>
+   Incremental on Debian <incremental-upgrades>

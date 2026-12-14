@@ -1,3 +1,6 @@
+.. meta::
+   :description: Overview of the GroupOffice webclient API: best practices, icons, entities and data stores, custom fields, and account and system settings panels.
+
 Webclient API
 =============
 

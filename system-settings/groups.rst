@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create GroupOffice user groups to manage permissions, learn about the Admins, Everyone and Internal groups, and set group members, permissions and modules.
+
 .. _user-groups:
 
 User groups

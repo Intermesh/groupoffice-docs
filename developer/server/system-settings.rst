@@ -1,3 +1,6 @@
+.. meta::
+   :description: Extend GroupOffice system settings from a module by implementing a settings model stored in the core_settings table, and add user settings as well.
+
 System settings
 ===============
 

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Step-by-step guide to switch from Microsoft Office 365 to GroupOffice: migrate users, mail, calendars, contacts and OneDrive files.
+
 Switch from Microsoft Office 365 to GroupOffice
 ================================================
 

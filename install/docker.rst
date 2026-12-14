@@ -1,3 +1,6 @@
+.. meta::
+   :description: Install GroupOffice with Docker using the official docker-groupoffice repository, or set up a development environment with docker-groupoffice-development.
+
 Docker
 ======
 

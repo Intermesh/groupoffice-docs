@@ -1,3 +1,6 @@
+.. meta::
+   :description: Manually upgrade a GroupOffice tarball installation: check requirements, register a license, replace the source and run the database update script.
+
 Manual upgrade from the Tarball
 -------------------------------
 

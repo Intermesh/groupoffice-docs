@@ -1,3 +1,6 @@
+.. meta::
+   :description: Add a module settings panel to the GroupOffice account settings dialog in the ExtJS webclient, using a user property defined on the server.
+
 .. _webclient-account-settings:
 
 Account settings

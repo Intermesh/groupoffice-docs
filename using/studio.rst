@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use the GroupOffice Studio module to generate your own modules without coding: create a module, add custom fields, set permissions and model options.
+
 .. _studio:
 
 Studio

@@ -1,3 +1,6 @@
+.. meta::
+   :description: System requirements for GroupOffice 26.0: supported operating system, web server, MySQL or MariaDB version, PHP 8.2 and the required PHP extensions.
+
 .. _system-requirements:
 
 System requirements

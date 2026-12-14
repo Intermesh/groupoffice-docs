@@ -1,3 +1,6 @@
+.. meta::
+   :description: Where GroupOffice logs errors and debug information, how to enable debug logging and how to log and manage Z-Push ActiveSync devices.
+
 .. _logging:
 
 Logging

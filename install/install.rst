@@ -1,3 +1,6 @@
+.. meta::
+   :description: Overview of the ways to install GroupOffice on a self-hosted server: system requirements, Debian or Ubuntu packages, Docker, tarball, extras and configuration.
+
 .. _install:
 
 Installation

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Step-by-step guide to switch from Google Workspace to GroupOffice: migrate users, Gmail, calendars, contacts and Google Drive files.
+
 Switch from Google Workspace to GroupOffice
 ============================================
 

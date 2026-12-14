@@ -1,3 +1,6 @@
+.. meta::
+   :description: Set up single sign-on in GroupOffice with OpenID Connect: use providers such as Azure, Google, Authentik or Keycloak, or use GroupOffice as the OIDC server.
+
 .. _oauth2:
 
 OpenID Connect

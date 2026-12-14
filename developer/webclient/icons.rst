@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use Material Design icons in the GroupOffice webclient, inline in HTML with the icon class or in ExtJS components with the ic- prefix on iconCls.
+
 Icons
 =====
 

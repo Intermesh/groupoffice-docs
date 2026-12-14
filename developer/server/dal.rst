@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use the GroupOffice database abstraction layer to build select queries and expressions in PHP that stay close to regular SQL and help prevent SQL injection.
+
 .. _dal:
 
 Database Abstraction Layer
