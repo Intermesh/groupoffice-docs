@@ -68,6 +68,33 @@ Constraints:
   * Move/Delete applies only to the full series.
   * Individual instances can be declined.
 
+.. _calendar-invitation-sender:
+
+Sender of invitations and replies
+`````````````````````````````````
+
+GroupOffice e-mails invitations, updates and cancellations to the participants, and it e-mails replies
+(accept, decline, maybe) to the organizer when the participant chooses to notify by e-mail. The sender of
+these messages depends on the e-mail accounts in GroupOffice:
+
+* When the user who sends the message can use an :ref:`e-mail account <create-imap-accounts>` in GroupOffice
+  with exactly the same e-mail address as the organizer or participant on the event, GroupOffice sends the
+  message with that account. The user is the sender.
+* Otherwise GroupOffice sends the message with the SMTP server of the
+  :doc:`notification settings </system-settings/notifications>`. The sender is the e-mail address of those
+  settings with the name of the user, and replies to the message go to the e-mail address of the user.
+
+GroupOffice doesn't send messages with the address of the user through the SMTP server of the notification
+settings, because the mail servers of the recipients would often reject them or mark them as spam (SPF and
+DMARC).
+
+So if a user should be the sender, give them an e-mail account in GroupOffice with the e-mail address that
+they use in the calendar. In an :ref:`owned calendar <calendar-types>` the messages are sent in the name of
+the owner, so the user needs access to an e-mail account of the owner.
+
+.. note:: The organizer's calendar processes a reply from the attached invitation, not from the sender. A reply
+   from the address of the notification settings updates the status of the participant all the same.
+
 Personal Calendar
 -----------------
 Every user with access to the calendar module has a personal calendar by default.
