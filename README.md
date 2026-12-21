@@ -3,7 +3,7 @@ Manual for GroupOffice
 
 This is the source repository for the manual:
 
-https://groupoffice.readthedocs.io/
+https://www.group-office.com/docs/latest/
 
 Building these docs with Docker
 -------------------------------

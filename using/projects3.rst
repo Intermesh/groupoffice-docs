@@ -39,8 +39,12 @@ up you can't add project resources and **they can't track time**.
 Migrating from Projects2
 ^^^^^^^^^^^^^^^^^^^^^^^^
 
-If you have used Projcets2 in the past, you can migrate your projects, templates, custom fields, statuses and tasks to
-the new projects module. Both modules need to be enabled.
+If you have used Projcets2 in the past, you can migrate your projects, templates, custom fields, statuses, time registrations
+and tasks to the new projects module. Both modules need to be enabled.
+
+.. note:: As of version 26.0 and 26.1 at the cusp of release, there are two features from Projects2 that are not yet
+    available in the new module: project trees and availability of project files in the files module. If you depend on either
+    of these, we will be implementing them at some time in the future, but it is not yet know when.
 
 There are two ways to perform the migration: from within the application and from the CLI.
 
